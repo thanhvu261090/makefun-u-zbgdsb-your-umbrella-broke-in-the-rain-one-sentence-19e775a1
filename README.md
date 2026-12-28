@@ -25,3 +25,8 @@ single line and validates its length before writing.
 The umbrella does not apologize for snapping; it resigns, blames the
 bus-splash puddle and the white sneakers, and points out that a
 six-dollar umbrella was never going to be the professional in the storm.
+
+## Finisher note
+
+The excuse stays one sentence and shameless: a resignation letter, not an
+apology, with the sprint, the puddle, and the white sneakers as evidence.

@@ -4,6 +4,9 @@
 Stdlib only and deterministic: the same sentence is produced on every run.
 The bounty gate accepts UTF-8 text of 1 to 200 characters in
 /output/entry.txt, so the sentence is validated before it is written.
+
+Finisher polish: "I resigned" does the work — the umbrella quits like an
+employee instead of apologizing like equipment.
 """
 
 import os
